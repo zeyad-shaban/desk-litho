@@ -1,4 +1,4 @@
-# Litho Stage Platform — Motorised XYZR Stage for the XSP-36 Microscope
+# Desk Litho — Motorised XYZR Stage for the XSP-36 Microscope
 
 A motorised **SELN LT60-LM** 4-axis stage (X, Y, Z, R) mounted under an **XSP-36 / XSP-36TV**
 compound microscope, carried by a laser-cut **5 mm MDF** platform with **4× NEMA 17**
