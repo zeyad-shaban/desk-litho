@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage — New Stuff to Buy</title>
+<style>
+  :root { color-scheme: light; }
+  body { font-family: "Segoe UI", Arial, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 18px; color: #1c2430; line-height: 1.45; background: #f6f7f9; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: #5b6675; margin: 0 0 18px; font-size: 14px; }
+  h2 { font-size: 16px; margin: 24px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #d8dee7; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d8dee7; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid #e4e9f0; text-align: left; vertical-align: top; font-size: 14px; }
+  th { background: #eef2f7; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: #4a5668; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { width: 30px; text-align: center; }
+  input[type=checkbox] { width: 17px; height: 17px; accent-color: #1f7a4d; }
+  .qty { white-space: nowrap; font-weight: 600; }
+  .note { color: #5b6675; font-size: 13px; }
+  .box { background: #fff7e6; border: 1px solid #e8c877; border-radius: 8px; padding: 10px 14px; margin: 18px 0 0; font-size: 13.5px; }
+  .small { font-size: 12.5px; color: #6b7684; margin-top: 18px; }
+  @media print { body { background: #fff; margin: 0; } table { border-color: #999; } .box { background: #fff; } input { display: none; } }
+</style>
+</head>
+<body>
+
+<h1>Stage — New Stuff to Buy</h1>
+<p class="sub">Only the things <b>not already on your purchase sheet</b>. Everything else (microscope, LT60-LM stage, 4× NEMA 17, 4× A4988, ESP32, microswitches, printed couplers if already printed) you already have.</p>
+
+<h2>MDF 5 mm Stage + Fasteners</h2>
+<table>
+  <thead><tr><th>✓</th><th>Item</th><th>Qty</th><th>What it is for</th></tr></thead>
+  <tbody>
+    <tr><td><input type="checkbox"></td><td><b>5 mm MDF sheet</b> — 600 × 400 mm minimum <i>(or laser-cutting service using our DXF set)</i></td><td class="qty">1 sheet</td><td>Top deck (245 x 154 mm), 2 side walls (right one notched for the low X motor), front wall, 4 motor plates (8 pieces). Files in <code>manufacturing/wood/</code>.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>M4 × 12 mm flat-head (countersunk) screws</b></td><td class="qty">4 (+2 spare)</td><td>Bolt the LT60-LM stage bottom (4× M4 counterbored holes at 50×50 mm) to the deck from below. Countersink the deck underside so the heads sit flush — the deck rests on the microscope base top.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>M3 × 12 mm socket-head bolts</b></td><td class="qty">16 (+4 spare)</td><td>Bolt 4× NEMA 17 motors to plates X, Y, R, Z (4 each). No nuts needed — the motor face holes are tapped M3. The lower pair of plate X is reached through the open deck notch.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>M3 × 6 mm grub / set screws</b></td><td class="qty">8 (+4 spare)</td><td>2 per printed coupler to clamp onto each LT60 micrometer knob (A, B, C, D).</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>M3 tap</b> (0.5 mm pitch, with tap holder)</td><td class="qty">1</td><td>Cut clean M3 threads in the printed coupler pilot holes (or drive the grub screws carefully into the plastic).</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>2.8 mm drill bit</b></td><td class="qty">1</td><td>Clean/ream the printed set-screw pilot holes if they print tight.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Countersink bit (90°, Ø8–10) or 9 mm Forstner bit</b></td><td class="qty">1</td><td>Flush-recess the 4 stage screw heads in the deck underside (Ø8.4 × 2.2 mm countersink or Ø9 × 2.5 mm counterbore).</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Metric Allen key / hex key set</b> (1.5, 2, 2.5, 3, 4 mm)</td><td class="qty">1 set</td><td>M3 bolts, M4 screws, M3 grub screws.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Small screw &amp; nut assortment</b> (M2/M3) + a few zip ties</td><td class="qty">1 box</td><td>Mounting the microswitches and tidying motor/endstop wires.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>240-grit sandpaper</b></td><td class="qty">1 sheet</td><td>Lightly sand MDF tabs so they push into the slots cleanly.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>PVA wood glue</b></td><td class="qty">1</td><td>Structural: glue the wall tabs &amp; corner joints and all plate tabs into the deck slots.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Adhesive rubber feet / pads</b></td><td class="qty">3–4</td><td>Optional — stick under the wall bottoms to protect the bench / stop sliding.</td></tr>
+  </tbody>
+</table>
+
+<h2>Electronics / Wiring Gaps</h2>
+<table>
+  <thead><tr><th>✓</th><th>Item</th><th>Qty</th><th>What it is for</th></tr></thead>
+  <tbody>
+    <tr><td><input type="checkbox"></td><td><b>12 V 5 A DC power adapter</b></td><td class="qty">1</td><td>Powers the A4988 drivers and motors. Not on your invoice sheet yet.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>DC barrel jack to screw-terminal adapter</b></td><td class="qty">2</td><td>Connects the 12 V adapter wires cleanly to the driver board.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Emergency stop push button 22 mm</b> (1 NO + 1 NC contact)</td><td class="qty">1</td><td>Safety cut-off in the motor supply/enable line.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Perfboard / prototype PCB</b> (double-sided, ~5 × 7 cm)</td><td class="qty">2</td><td>Mount the 4× A4988 modules and wire them to the ESP32 — the CNC shield is Arduino UNO shape, not ESP32.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>2.54 mm female header strips</b> (40-pin)</td><td class="qty">2</td><td>Sockets for the A4988 driver modules on the perfboard.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Dupont jumper wire kit</b> (M-M, M-F, F-F)</td><td class="qty">1 kit</td><td>Connect ESP32 ↔ A4988 drivers ↔ endstop switches.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>22 AWG flexible hookup wire</b> (red/black, small spool)</td><td class="qty">1 set</td><td>Power, motors and limit-switch wiring.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>Micro-USB data cable</b></td><td class="qty">1</td><td>Programming and powering the ESP32 during setup.</td></tr>
+    <tr><td><input type="checkbox"></td><td><b>PETG or PLA+ filament</b> (or 3D-print service)</td><td class="qty">enough for 4 couplers + spares</td><td>Print <code>StageCoupler.stl</code> ×3 (X, Y, Z) and <code>StageCoupler_R.stl</code> ×1 (R) at 100% infill, ≥4 walls. Files in <code>manufacturing/3d_parts/</code>.</td></tr>
+  </tbody>
+</table>
+
+<div class="box">
+  <b>Not needed — do not buy again:</b> motors, A4988 drivers, ESP32, CNC shield, microswitches, microscope, LT60-LM stage, calibration slides, GT2 belts/pulleys, lead screws, smooth rods, linear bearings, 28BYJ-48 motors, <s>20 mm M4 standoffs</s> (removed in Rev. B — the stage sits directly on the deck).
+</div>
+
+<p class="small">MDF files: <code>manufacturing/wood/drawings/MDF5_Manufacturer_Package.pdf</code> &amp; <code>manufacturing/wood/dxf/MDF5_CutSheet_ALL.dxf</code> &nbsp;·&nbsp; Couplers: <code>manufacturing/3d_parts/</code> &nbsp;·&nbsp; Project map: <code>README.md</code></p>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+    "platformio-ide.useBuiltinPIOCore": true,
+    "platformio-ide.useDevelopmentPIOCore": true,
+    "platformio-ide.autoRebuildAutocompleteIndex": true
+}

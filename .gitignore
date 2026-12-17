@@ -1,0 +1,16 @@
+# Purchases / invoices (personal financial documents)
+purchases/
+thesis/docs/Final_Purchases.xlsx
+
+# Separate repository cloned as reference inside the thesis assets
+thesis/assets/source_repo/litho_ai/
+
+# Python / OS / editor noise
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini
+.playwright-mcp/
+*.tmp

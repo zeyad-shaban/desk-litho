@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "fusion": {
+        "type": "remote",
+        "url": "http://127.0.0.1:27182/mcp",
+        "disabled": false
+      }
+    }
+  }
+}
